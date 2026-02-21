@@ -1,0 +1,67 @@
+============================================================
+           AI USAGE DECLARATION
+============================================================
+
+Name: Istiak Al Imran
+Student ID: 2302040
+Assignment: Assignment 1 - VangtiChai (Taka Change Calculator)
+Date: 2026-02-22
+
+------------------------------------------------------------
+1. AI TOOLS USED (check all that apply)
+------------------------------------------------------------
+[ ] None
+[ ] ChatGPT
+[ ] GitHub Copilot
+[ ] Google Gemini
+[✓] Claude
+[ ] Cursor
+[ ] Other: ________________
+
+------------------------------------------------------------
+2. PURPOSE OF AI USE (check all that apply)
+------------------------------------------------------------
+[✓] Learning/understanding concepts
+[✓] Debugging my code
+[ ] Generating code snippets
+[ ] Writing text content
+[✓] Design/styling ideas
+[ ] Image generation
+[ ] Other: ________________
+
+------------------------------------------------------------
+3. DESCRIPTION OF AI USE
+------------------------------------------------------------
+Briefly describe what you used AI for and how:
+
+I used Claude as a learning and debugging assistant while building
+this Flutter application. As I am new to app development, I relied
+on Claude to understand Flutter concepts, widget structures, and
+Dart syntax. I also used it for debugging runtime errors and UI
+issues, as well as getting suggestions for styling and layout
+improvements to make the app responsive across different devices.
+
+------------------------------------------------------------
+4. AI-ASSISTED SECTIONS
+------------------------------------------------------------
+List specific files/sections where AI helped significantly:
+
+File: lib/main.dart      Section: UI layout and styling
+File: lib/main.dart      Section: Debugging widget errors
+File: lib/main.dart      Section: Responsive design for portrait/landscape
+
+------------------------------------------------------------
+5. DECLARATION
+------------------------------------------------------------
+I declare that:
+- This disclosure is complete and accurate
+- I understand all code in my submission
+- I can explain and modify my work if asked
+- I take full responsibility for my submission
+
+Signature: Istiak
+Date: 2026-02-22
+
+============================================================
+Save as: docs/AI_Declaration.txt
+============================================================
